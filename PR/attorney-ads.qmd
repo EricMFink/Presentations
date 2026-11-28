@@ -10,6 +10,8 @@ filters:
 format:
   metropolis-revealjs: 
     css: /css/metropolis.css
+    template-partials:
+      - /pandoc/title-slide.html
     controls: true
     navigation-mode: vertical
     incremental: true
