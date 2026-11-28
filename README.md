@@ -1,3 +1,0 @@
-# Presentations 
-
-## Eric M. Fink 
