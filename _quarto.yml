@@ -1,0 +1,83 @@
+project:
+  type: website
+
+website:
+  title: "Presentations"
+  page-navigation: true
+  page-footer:
+      center: 
+        - text: "Last updated: {{< now >}}"
+  sidebar:
+    style: "floating"
+    search: true
+    tools:
+      - icon: github
+        menu:
+          - text: Report an issue
+            href:  https://github.com/EricMFink/Presentations/issues/new
+          - text: View source code
+            href:  https://github.com/Presentations
+    collapse-level: 2
+    contents: 
+      - href: index.qmd
+        text: Home
+      - section: Civil Procedure
+        contents:
+        - text: Personal Jurisdiction
+          href: CivPro/personal-jurisdiction.qmd
+          target: _blank
+      - section: Professional Responsibility
+        contents:
+        - text: Professional Gatekeeping
+          href: PR/gatekeeping.qmd
+          target: _blank
+        - text: Advertising & Solicitation
+          href: PR/advertising.qmd
+          target: _blank
+        - text: Attorney Ads
+          href: PR/attorney-ads.qmd
+          target: _blank
+        - text: Attorney-Client Relationship
+          href: PR/attorney-client.qmd
+          target: _blank
+        - text: Duty of Care
+          href: PR/competence.qmd
+          target: _blank
+        - text: Confidentiality & Privileges
+          href: PR/confidentiality.qmd
+          target: _blank
+        - text: Conflicts of Interest
+          href: PR/conflicts.qmd
+          target: _blank
+        - text: Duties in Litigation
+          href: PR/litigation.qmd
+          target: _blank
+        - text: Duties to Those Who Are Not Clients
+          href: PR/nonclients.qmd
+          target: _blank
+      - section: Employment Law
+        contents:
+        - text: "Intro to Law: Employment"
+          href: EmploymentLaw/intro-to-law-employment.qmd
+          target: _blank
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: css/revealjs-styles.css
+    title-block-style: none
+    reference-location: margin
+    citation-location: margin
+    toc: false
+    number-sections: false
+    include-in-header:
+    - text: |
+        <link rel="stylesheet" href="https://use.typekit.net/viv2jun.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+        <link rel="shortcut icon" href="https://www.emfink.net/img/favicon.ico">
+        <meta name="robots" content="noarchive">
+

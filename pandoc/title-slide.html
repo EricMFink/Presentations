@@ -1,0 +1,20 @@
+<section id="$idprefix$title-slide"$for(title-slide-attributes/pairs)$ $it.key$="$it.value$"$endfor$>
+$if(subtitle)$
+  <h1 class="title-with-subtitle">$title$:</h1>
+  <h2 class="subtitle">$subtitle$</h2>
+$else$
+  <h1 class="title">$title$</h1>
+$endif$
+$if(course)$
+  <h2 class="course">$course$</h2>
+$endif$
+$if(author)$
+  <h3 class="author">$author$</h3>
+$endif$
+$if(institute)$
+  <h3 class="institute">$institute$</h3>
+$endif$
+$if(date)$
+  <p class="date">$date$</p>
+$endif$
+</section>
