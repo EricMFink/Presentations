@@ -1,7 +1,6 @@
 ---
 title: Duties to Those Who Are Not Clients
 course: Professional Responsibility
-author: "Prof. Fink"
 institute: Elon Law School
 
 filters:

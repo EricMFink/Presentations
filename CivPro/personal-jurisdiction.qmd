@@ -2,7 +2,6 @@
 title: "Personal Jurisdiction"
 subtitle: "How Does the Shoe Fit?"
 course: Civil Procedure
-author: "Prof. Fink"
 institute: Elon Law School
 
 format:

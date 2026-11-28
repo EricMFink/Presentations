@@ -1,7 +1,6 @@
 ---
 title: Duties in Litigation
 course: Professional Responsibility
-author: "Prof. Fink"
 institute: Elon Law School
 
 filters:

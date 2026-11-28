@@ -1,7 +1,6 @@
 ---
 title: Attorney Advertisments 
 course: Professional Responsibility
-author: "Prof. Fink"
 institute: Elon Law School
 
 filters:

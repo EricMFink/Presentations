@@ -1,7 +1,6 @@
 ---
 title: Conflicts 
 course: Professional Responsibility
-author: "Prof. Fink"
 institute: Elon Law School
 
 filters:

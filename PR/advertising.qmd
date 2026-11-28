@@ -1,7 +1,6 @@
 ---
 title: Advertising & Solicitation
 course: Professional Responsibility
-author: "Prof. Fink"
 institute: Elon Law School
 
 filters:
