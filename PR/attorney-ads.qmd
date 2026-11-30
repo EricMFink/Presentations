@@ -1,5 +1,5 @@
 ---
-title: Attorney Advertisments 
+title: Attorney Ads 
 course: Professional Responsibility
 institute: Elon Law School
 
